@@ -1,86 +1,92 @@
 {
-    "id":  "com.vensuko.cargoshift",
-    "itemType":  "game",
-    "platform":  "desktop",
-    "name":  "CARGO SHIFT",
-    "version":  "1.0.1",
-    "description":  "An offline industrial warehouse puzzle game with 500 main jobs and five expert exams.",
-    "developer":  "VENSUKO",
-    "releaseDate":  "2026-11-03",
-    "categories":  [
-                       "Puzzle",
-                       "Strategy",
-                       "Offline"
-                   ],
-    "tags":  [
-                 {
-                     "id":  "puzzle",
-                     "weight":  3
-                 },
-                 {
-                     "id":  "strategy",
-                     "weight":  3
-                 },
-                 {
-                     "id":  "offline",
-                     "weight":  3
-                 },
-                 {
-                     "id":  "native",
-                     "weight":  2
-                 }
-             ],
-    "coverImage":  "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/cover_2x3.webp",
-    "bannerImage":  "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/banner_3x1.webp",
-    "iconImage":  "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/icon_512.webp",
-    "executable":  "CargoShift.exe",
-    "requiredPaths":  [
-                          "CargoShift.exe"
-                      ],
-    "installSizeBytes":  10800128,
-    "defaultInstallFolder":  "CARGO SHIFT",
-    "distribution":  {
-                         "channel":  "direct",
-                         "packageType":  "zip"
-                     },
-    "supportedActions":  [
-                             "install",
-                             "launch",
-                             "update",
-                             "repair",
-                             "uninstall",
-                             "openFolder",
-                             "moveInstall"
-                         ],
-    "installStrategy":  {
-                            "kind":  "zipArchive",
-                            "rootFolder":  "."
-                        },
-    "download":  {
-                     "sizeBytes":  5003617,
-                     "url":  "https://github.com/ju53648/cargo-shift-builds/releases/download/v1.0.1/cargo-shift-1.0.1-win64.zip",
-                     "sha256":  "612b01565f52e13b0775f2de9d4135ae7b4fc6eb40d1ce73b249956336fe6d1a",
-                     "kind":  "httpArchive"
-                 },
-    "changelog":  [
-                      {
-                          "date":  "2026-11-03",
-                          "version":  "1.0.1",
-                          "items":  [
-                                        "500 main contracts, five expert exams and bilingual training.",
-                                        "Industrial visuals, calm forklift motion and improved menus.",
-                                        "Offline save data, hints and gamepad-free keyboard/mouse controls."
-                                    ]
-                      }
-                  ],
-    "localizations":  {
-                          "de":  {
-                                     "description":  "Offline-LogistikrÃƒÂ¤tsel mit 500 HauptauftrÃƒÂ¤gen, fÃƒÂ¼nf MeisterprÃƒÂ¼fungen und zweisprachigen Tutorials.",
-                                     "categories":  [
-                                                        "RÃƒÂ¤tsel",
-                                                        "Strategie",
-                                                        "Offline"
-                                                    ]
-                                 }
-                      }
+  "id": "com.vensuko.cargoshift",
+  "itemType": "game",
+  "platform": "desktop",
+  "name": "CARGO SHIFT",
+  "version": "1.0.1",
+  "description": "Think ahead, move cargo with precision, and solve 500 warehouse puzzles. Every move brings you closer to mastery.",
+  "developer": "VENSUKO",
+  "releaseDate": "2026-11-03",
+  "categories": [
+    "Puzzle",
+    "Strategy",
+    "Offline"
+  ],
+  "tags": [
+    {
+      "id": "puzzle",
+      "weight": 3
+    },
+    {
+      "id": "strategy",
+      "weight": 3
+    },
+    {
+      "id": "offline",
+      "weight": 3
+    },
+    {
+      "id": "native",
+      "weight": 2
+    }
+  ],
+  "coverImage": "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/cover_2x3.webp",
+  "bannerImage": "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/banner_3x1.webp",
+  "iconImage": "https://raw.githubusercontent.com/ju53648/cargo-shift-builds/main/artwork/2026-11-17-v2/cargo-shift/icon_512.webp",
+  "executable": "CargoShift.exe",
+  "requiredPaths": [
+    "CargoShift.exe"
+  ],
+  "installSizeBytes": 10800128,
+  "defaultInstallFolder": "CARGO SHIFT",
+  "distribution": {
+    "channel": "direct",
+    "packageType": "zip"
+  },
+  "supportedActions": [
+    "install",
+    "launch",
+    "update",
+    "repair",
+    "uninstall",
+    "openFolder",
+    "moveInstall"
+  ],
+  "installStrategy": {
+    "kind": "zipArchive",
+    "rootFolder": "."
+  },
+  "download": {
+    "sizeBytes": 5003617,
+    "url": "https://github.com/ju53648/cargo-shift-builds/releases/download/v1.0.1/cargo-shift-1.0.1-win64.zip",
+    "sha256": "612b01565f52e13b0775f2de9d4135ae7b4fc6eb40d1ce73b249956336fe6d1a",
+    "kind": "httpArchive"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-03",
+      "version": "1.0.1",
+      "items": [
+        "500 main contracts, five expert exams and bilingual training.",
+        "Industrial visuals, calm forklift motion and improved menus.",
+        "Offline save data, hints and gamepad-free keyboard/mouse controls."
+      ]
+    }
+  ],
+  "localizations": {
+    "de": {
+      "description": "Plane voraus, bewege Fracht präzise und meistere 500 knifflige Lagerhaus-Rätsel. Hier zählt jeder Zug.",
+      "categories": [
+        "Rätsel",
+        "Strategie",
+        "Offline"
+      ]
+    },
+    "en": {
+      "description": "Think ahead, move cargo with precision, and solve 500 warehouse puzzles. Every move brings you closer to mastery."
+    },
+    "pl": {
+      "description": "Planuj z wyprzedzeniem, precyzyjnie przewoź ładunki i rozwiąż 500 magazynowych łamigłówek. Każdy ruch przybliża cię do mistrzostwa."
+    }
+  }
 }
